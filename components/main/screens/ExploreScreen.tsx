@@ -273,7 +273,6 @@ const LocationInsurance: React.FC = () => {
         navigator.geolocation.getCurrentPosition(
             async (position) => {
                 const { latitude, longitude } = position.coords;
-                // FIX: Added an empty array for the history argument to match the function signature.
                 const response = await getGroundedResponse(t('explore.location.prompt'), [], { latitude, longitude }, language);
                 setResult(response);
                 setIsLoading(false);
@@ -370,7 +369,8 @@ const VideoGenerator: React.FC = () => {
                 operation = await checkVideoOperation(operation);
             }
             const downloadLink = operation.response?.generatedVideos?.[0]?.video?.uri;
-            if (downloadLink && process.env.API_KEY) {
+// FIX: Replaced import.meta.env.VITE_API_KEY with process.env.API_KEY and removed the unnecessary API key check.
+            if (downloadLink) {
                 const response = await fetch(`${downloadLink}&key=${process.env.API_KEY}`);
                 const blob = await response.blob();
                 setVideoUrl(URL.createObjectURL(blob));

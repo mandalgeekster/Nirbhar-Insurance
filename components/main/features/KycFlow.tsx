@@ -65,7 +65,6 @@ const StepContainer: React.FC<{ icon: React.ReactNode, title: string, body?: str
     );
 };
 
-// FIX: Destructure onNext from props.
 const IntroStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     const { t } = useTranslation();
     return (
@@ -80,7 +79,6 @@ const IntroStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     );
 };
 
-// FIX: Destructure onNext from props.
 const PanStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     const { t } = useTranslation();
     const [pan, setPan] = useState('');
@@ -99,7 +97,6 @@ const PanStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     );
 };
 
-// FIX: Destructure onNext from props.
 const AadhaarStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     const { t } = useTranslation();
     const [aadhaar, setAadhaar] = useState('');
@@ -118,7 +115,6 @@ const AadhaarStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     );
 };
 
-// FIX: Destructure onNext from props.
 const AadhaarOtpStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     const { t } = useTranslation();
     return (
@@ -138,7 +134,6 @@ const AadhaarOtpStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     );
 };
 
-// FIX: Destructure onNext from props.
 const SelfieStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     const { t } = useTranslation();
     const [imageSrc, setImageSrc] = useState<string | null>(null);
@@ -215,7 +210,6 @@ const SelfieStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     );
 };
 
-// FIX: Destructure onNext from props.
 const UploadStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     const { t } = useTranslation();
     return (
@@ -230,7 +224,6 @@ const UploadStep: React.FC<{ onNext: () => void }> = ({ onNext }) => {
     );
 };
 
-// FIX: Destructure onComplete from props.
 const SuccessStep: React.FC<{ onComplete: () => void }> = ({ onComplete }) => {
     const { t } = useTranslation();
     useEffect(() => {

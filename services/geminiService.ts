@@ -4,7 +4,7 @@ import { GoogleGenAI, GenerateContentResponse, Type, Modality, GroundingChunk as
 import type { GroundingChunk, Message } from "../types";
 import { LANGUAGES } from "../constants";
 
-
+// FIX: Replaced import.meta.env.VITE_API_KEY with process.env.API_KEY
 const getAiClient = () => new GoogleGenAI({ apiKey: process.env.API_KEY });
 
 // --- Text & Chat ---
